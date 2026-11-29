@@ -11,7 +11,7 @@ copied message into Claude Code or Codex. It runs the steps below for you.
 ### Claude Code, by hand
 
 ```
-claude plugin marketplace add Atab-Group/lbf-claude
+claude plugin marketplace add Atab-Group/Consulting-LBF-Claude
 claude plugin marketplace update lbf
 claude plugin install lbf@lbf --scope user
 echo '{"api_key":"<your lbf_ key>"}' | claude plugin configure lbf@lbf --values-stdin
@@ -23,7 +23,7 @@ The key is kept in your system's credential store (on Linux, Claude Code's own c
 ### Codex, by hand
 
 ```
-codex plugin marketplace add Atab-Group/lbf-claude
+codex plugin marketplace add Atab-Group/Consulting-LBF-Claude
 codex plugin add lbf@lbf
 echo "export LBF_API_KEY='<your lbf_ key>'" >> ~/.zshrc    # ~/.bashrc on Linux
 ```
